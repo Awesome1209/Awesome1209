@@ -1,6 +1,6 @@
 # Halo Guys, I'm Awi! 👋
 
-I am an Informatics Engineering student with a versatile skill set spanning the **Data Ecosystem, UI/UX & Graphic Design, Spatial Technology, and Full-Stack Development (Web & Mobile)**.
+I am an Informatics Engineering student with a versatile skill set spanning the **Full-Stack Development (Web & Mobile), Data Ecosystem, UI/UX & Graphic Design, and Spatial Technology**.
 
 I have the flexibility to take on specific roles tailored to project needs—whether it's engineering data architectures, processing spatial information, developing end-to-end web/mobile applications, or designing intuitive visual interfaces—to deliver targeted and effective technological solutions.
 
